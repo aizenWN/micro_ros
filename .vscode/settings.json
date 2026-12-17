@@ -1,0 +1,29 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/Data/mars_rover/ros2_ws/install/rover_description/lib/python3.12/site-packages",
+        "/Data/mars_rover/ros2_ws/install/prueba_python/lib/python3.12/site-packages",
+        "/Data/mars_rover/ros2_ws/install/prueba_custom_interfaces/lib/python3.12/site-packages",
+        "/Data/mars_rover/ros2_ws/install/gazebo_world_generator/lib/python3.12/site-packages",
+        "/Data/mars_rover/microros_ws/install/micro_ros_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/opt/gz_sim_vendor/lib/python",
+        "/opt/ros/jazzy/opt/sdformat_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_transport_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/Data/mars_rover/ros2_ws/install/rover_description/lib/python3.12/site-packages",
+        "/Data/mars_rover/ros2_ws/install/prueba_python/lib/python3.12/site-packages",
+        "/Data/mars_rover/ros2_ws/install/prueba_custom_interfaces/lib/python3.12/site-packages",
+        "/Data/mars_rover/ros2_ws/install/gazebo_world_generator/lib/python3.12/site-packages",
+        "/Data/mars_rover/microros_ws/install/micro_ros_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/opt/gz_sim_vendor/lib/python",
+        "/opt/ros/jazzy/opt/sdformat_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_transport_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python",
+        "/opt/ros/jazzy/opt/gz_math_vendor/lib/python",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}
